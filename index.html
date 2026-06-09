@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build Your Squad — Crocs x FIFA World Cup 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --black: #0A0A0A; --white: #ffffff; --off-white: #F8F7F4;
+  --green: #1A6B3C; --green-light: #E8F5EE; --green-mid: #2E8B57;
+  --gold: #C9960C; --gray-100: #F4F4F2; --gray-200: #E8E8E4;
+  --gray-400: #ADADAA; --gray-600: #6B6B68; --gray-800: #2E2E2C;
+  --red: #C0392B;
+}
+body { font-family: 'Helvetica Neue', Arial, sans-serif; color: var(--black); background: var(--white); line-height: 1.6; }
+nav { position: fixed; top: 0; left: 0; right: 0; background: var(--black); padding: 0 48px; height: 56px; display: flex; align-items: center; justify-content: space-between; z-index: 100; }
+.nav-logo { font-size: 12px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--white); }
+.nav-logo span { color: var(--gold); }
+.nav-right { display: flex; align-items: center; gap: 24px; }
+.nav-live { display: flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 700; color: var(--red); letter-spacing: 0.1em; text-transform: uppercase; }
+.nav-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--red); animation: blink 1.5s infinite; }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.2} }
+.nav-meta { font-size: 11px; color: #666; }
+
+.hero { background: var(--black); padding: 120px 48px 80px; }
+.hero-grid { display: grid; grid-template-columns: 1fr 400px; gap: 80px; align-items: end; max-width: 1100px; }
+.eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.eyebrow::before { content: ''; display: inline-block; width: 20px; height: 1.5px; background: var(--gold); }
+h1 { font-size: 72px; font-weight: 900; line-height: 0.95; letter-spacing: -0.03em; color: var(--white); margin-bottom: 24px; }
+h1 .gold { color: var(--gold); }
+.hero-sub { font-size: 16px; color: #888; max-width: 460px; margin-bottom: 36px; line-height: 1.65; }
+.stat-row { display: flex; gap: 36px; }
+.stat-num { font-size: 34px; font-weight: 900; color: var(--white); line-height: 1; }
+.stat-label { font-size: 11px; color: #555; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 3px; }
+
+.charm-card { background: #111; border: 1px solid #222; border-radius: 16px; padding: 28px; }
+.charm-card-title { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
+.charm-card-sub { font-size: 11px; color: #444; margin-bottom: 20px; font-style: italic; }
+.slot { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid #1e1e1e; }
+.slot:last-child { border-bottom: none; }
+.slot-num { width: 28px; height: 28px; border-radius: 50%; background: var(--gold); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; color: var(--black); flex-shrink: 0; }
+.slot-name { font-size: 14px; font-weight: 700; color: var(--white); }
+.slot-desc { font-size: 12px; color: #555; }
+.slot-tag { margin-left: auto; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 8px; border-radius: 100px; white-space: nowrap; }
+.t1{background:#0d2b18;color:#4CAF50} .t2{background:#2a1e05;color:var(--gold)} .t3{background:#1a1a2e;color:#9c88ff} .t4{background:#1e1a2e;color:#c084fc} .t5{background:#1a2e2e;color:#67e8f9}
+
+.insight-strip { background: var(--off-white); padding: 52px 48px; border-top: 3px solid var(--gold); }
+.insight-inner { max-width: 1100px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.insight-quote { font-size: 28px; font-weight: 900; line-height: 1.25; letter-spacing: -0.01em; }
+.insight-quote em { font-style: normal; color: var(--green); }
+.insight-body { font-size: 15px; color: var(--gray-600); line-height: 1.75; }
+
+.divider { height: 1px; background: var(--gray-200); margin: 0 48px; }
+section { padding: 72px 48px; max-width: 1100px; }
+.sec-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gray-400); margin-bottom: 36px; display: flex; align-items: center; gap: 12px; }
+.sec-label span { display: inline-block; width: 20px; height: 1px; background: var(--gray-400); }
+h2 { font-size: 36px; font-weight: 900; letter-spacing: -0.02em; margin-bottom: 12px; }
+h2 em { font-style: normal; color: var(--green); }
+.sec-intro { font-size: 16px; color: var(--gray-600); max-width: 600px; margin-bottom: 48px; }
+
+.charm-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.cb { border: 1px solid var(--gray-200); border-radius: 12px; padding: 22px 18px; position: relative; overflow: hidden; }
+.cb::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; }
+.cb-1::before{background:#4CAF50} .cb-2::before{background:var(--gold)} .cb-3::before{background:#9c88ff} .cb-4::before{background:#c084fc} .cb-5::before{background:#67e8f9}
+.cb-num { font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gray-400); margin-bottom: 10px; }
+.cb h3 { font-size: 15px; font-weight: 800; margin-bottom: 5px; }
+.cb-role { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 10px; }
+.r1{color:#2E7D32} .r2{color:#C9960C} .r3{color:#6d28d9} .r4{color:#7e22ce} .r5{color:#0e7490}
+.cb p { font-size: 13px; color: var(--gray-600); line-height: 1.55; }
+.cb-eg { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--gray-200); font-size: 12px; color: var(--gray-400); font-style: italic; }
+
+.note-box { background: var(--gray-100); border-left: 3px solid var(--gold); border-radius: 0 8px 8px 0; padding: 16px 20px; margin-top: 32px; font-size: 13px; color: var(--gray-600); line-height: 1.6; }
+.note-box strong { color: var(--gray-800); font-weight: 700; }
+
+.nd-box { background: var(--off-white); border: 2px dashed var(--gray-200); border-radius: 12px; padding: 32px 28px; }
+.nd-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--red); margin-bottom: 14px; }
+.nd-title { font-size: 22px; font-weight: 900; margin-bottom: 10px; }
+.nd-body { font-size: 14px; color: var(--gray-600); line-height: 1.7; max-width: 680px; margin-bottom: 24px; }
+.nd-flow { display: flex; align-items: center; flex-wrap: wrap; gap: 0; }
+.nd-step { background: var(--white); border: 1px solid var(--gray-200); border-radius: 8px; padding: 10px 14px; font-size: 13px; font-weight: 600; }
+.nd-arrow { font-size: 14px; color: var(--gray-400); padding: 0 10px; }
+
+.tl-row { display: grid; grid-template-columns: 140px 40px 1fr; }
+.tl-left { text-align: right; padding: 26px 0; }
+.tl-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gray-400); }
+.tl-dates { font-size: 13px; font-weight: 700; color: var(--black); margin-top: 3px; }
+.tl-spine { display: flex; flex-direction: column; align-items: center; }
+.tl-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; margin-top: 30px; }
+.d-green{background:var(--green-mid)} .d-gold{background:var(--gold)} .d-red{background:var(--red)} .d-purple{background:#9C27B0}
+.tl-line { width: 1px; flex: 1; background: var(--gray-200); min-height: 32px; }
+.tl-right { padding: 18px 0 32px; padding-left: 20px; }
+.tl-card { border: 1px solid var(--gray-200); border-radius: 12px; padding: 22px 26px; }
+.tl-card h3 { font-size: 17px; font-weight: 800; margin-bottom: 5px; }
+.tl-sub { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 12px; }
+.s-green{color:var(--green-mid)} .s-gold{color:var(--gold)} .s-red{color:var(--red)} .s-purple{color:#9C27B0}
+.tl-card p { font-size: 14px; color: var(--gray-600); line-height: 1.6; margin-bottom: 12px; }
+.tl-mech { background: var(--gray-100); border-radius: 8px; padding: 12px 16px; font-size: 13px; color: var(--gray-800); line-height: 1.6; }
+.tl-mech strong { font-weight: 700; }
+
+.artist-section { background: var(--black); padding: 72px 48px; }
+.artist-inner { max-width: 1100px; }
+.a-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); margin-bottom: 32px; display: flex; align-items: center; gap: 10px; }
+.a-eyebrow::before { content: ''; display: inline-block; width: 20px; height: 1.5px; background: var(--gold); }
+.artist-section h2 { color: var(--white); margin-bottom: 12px; }
+.a-insight { font-size: 19px; font-weight: 300; color: #888; line-height: 1.65; max-width: 700px; margin-bottom: 40px; border-left: 3px solid var(--gold); padding-left: 24px; }
+.a-insight strong { color: var(--white); font-weight: 700; }
+.ht-card { background: #111; border: 1px solid #222; border-radius: 14px; padding: 28px; margin-bottom: 20px; }
+.ht-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 18px; display: flex; align-items: center; gap: 10px; }
+.ht-label::after { content: ''; flex: 1; height: 1px; background: #222; }
+.artist-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+.ap { display: flex; flex-direction: column; gap: 2px; background: #1a1a1a; border: 1px solid #2e2e2e; border-radius: 100px; padding: 8px 18px; }
+.ap.hl { border-color: var(--gold); background: #1a1400; }
+.ap-name { font-size: 14px; font-weight: 700; }
+.ap.hl .ap-name { color: var(--gold); }
+.ap:not(.hl) .ap-name { color: var(--white); }
+.ap-fan { font-size: 11px; color: #555; }
+.a-strat { background: #0d1a0d; border: 1px solid #1e3a1e; border-radius: 10px; padding: 20px 24px; }
+.a-strat-title { font-size: 12px; font-weight: 700; color: #4CAF50; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 10px; }
+.a-strat p { font-size: 14px; color: #777; line-height: 1.7; }
+.a-strat strong { color: #bbb; }
+.oc-card { background: #111; border: 1px solid #222; border-radius: 14px; padding: 28px; }
+.oc-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #64b5f6; margin-bottom: 18px; display: flex; align-items: center; gap: 10px; }
+.oc-label::after { content: ''; flex: 1; height: 1px; background: #222; }
+.oc-cities { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
+.oc-city-name { font-size: 11px; font-weight: 700; color: #64b5f6; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 5px; }
+.oc-city-artists { font-size: 14px; color: #aaa; }
+
+.tier-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.tier-card { border: 1px solid var(--gray-200); border-radius: 12px; padding: 28px; }
+.tier-card.ft { border-color: var(--green); border-width: 2px; }
+.tier-badge { display: inline-flex; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 12px; border-radius: 100px; margin-bottom: 14px; }
+.b-micro{background:var(--gray-100);color:var(--gray-800)} .b-mid{background:var(--green-light);color:var(--green)}
+.tier-stat { font-size: 26px; font-weight: 900; margin-bottom: 3px; }
+.tier-sub { font-size: 12px; color: var(--gray-600); margin-bottom: 18px; }
+.tier-list { list-style: none; font-size: 14px; color: var(--gray-800); line-height: 2.1; }
+.tier-list li::before { content: '→ '; color: var(--green); font-weight: 700; }
+
+.kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--gray-200); border: 1px solid var(--gray-200); border-radius: 12px; overflow: hidden; }
+.kpi-cell { background: var(--white); padding: 26px 22px; }
+.kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gray-400); margin-bottom: 8px; }
+.kpi-val { font-size: 24px; font-weight: 900; line-height: 1; margin-bottom: 6px; }
+.kpi-desc { font-size: 12px; color: var(--gray-600); line-height: 1.5; }
+
+footer { background: var(--black); padding: 36px 48px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+footer p { font-size: 13px; color: #444; }
+footer strong { color: #888; }
+.f-right { text-align: right; }
+
+@media(max-width:768px){
+  nav{padding:0 20px} .nav-meta{display:none}
+  .hero{padding:90px 20px 56px} .hero-grid{grid-template-columns:1fr;gap:36px}
+  h1{font-size:42px} .insight-strip{padding:40px 20px} .insight-inner{grid-template-columns:1fr;gap:24px}
+  section{padding:48px 20px} .charm-grid{grid-template-columns:1fr 1fr}
+  .tl-row{grid-template-columns:90px 32px 1fr} .artist-section{padding:48px 20px}
+  .oc-cities{grid-template-columns:1fr} .tier-grid{grid-template-columns:1fr}
+  .kpi-row{grid-template-columns:repeat(2,1fr)} footer{padding:28px 20px}
+  .divider{margin:0 20px} .nd-flow{flex-direction:column;align-items:flex-start;gap:8px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Eunice Pak <span>× Crocs × FIFA 2026</span></div>
+  <div class="nav-right">
+    <div class="nav-live"><div class="nav-dot"></div>Tournament Starts Jun 11</div>
+    <div class="nav-meta">TikTok Shop Activation Concept — 2026</div>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">TikTok Shop Creator Affiliate Campaign</div>
+      <h1>Build<br>Your<br><span class="gold">Squad.</span></h1>
+      <p class="hero-sub">A real-time TikTok Shop creator affiliate campaign turning the FIFA World Cup 2026 into Crocs' biggest social commerce moment — one Jibbitz charm at a time.</p>
+      <div class="stat-row">
+        <div><div class="stat-num">48</div><div class="stat-label">Nations</div></div>
+        <div><div class="stat-num">5</div><div class="stat-label">Charm Slots</div></div>
+        <div><div class="stat-num">∞</div><div class="stat-label">Combinations</div></div>
+        <div><div class="stat-num">39</div><div class="stat-label">Days of Content</div></div>
+      </div>
+    </div>
+    <div class="charm-card">
+      <div class="charm-card-title">The Build Your Squad Framework</div>
+      <div class="charm-card-sub">A proposed 5-charm bundle concept using Crocs' existing FIFA-licensed and Jibbitz inventory</div>
+      <div class="slot">
+        <div class="slot-num">1</div>
+        <div><div class="slot-name">The Nation</div><div class="slot-desc">Your country's flag charm</div></div>
+        <span class="slot-tag t1">Identity</span>
+      </div>
+      <div class="slot">
+        <div class="slot-num">2</div>
+        <div><div class="slot-name">The GOAT</div><div class="slot-desc">Your player pick</div></div>
+        <span class="slot-tag t2">Debate fuel</span>
+      </div>
+      <div class="slot">
+        <div class="slot-num">3</div>
+        <div><div class="slot-name">The Artist</div><div class="slot-desc">Your halftime or opening show pick</div></div>
+        <span class="slot-tag t3">Music fan</span>
+      </div>
+      <div class="slot">
+        <div class="slot-num">4</div>
+        <div><div class="slot-name">The Vibe</div><div class="slot-desc">A personal charm — hobby, fandom, aesthetic</div></div>
+        <span class="slot-tag t4">Personal</span>
+      </div>
+      <div class="slot">
+        <div class="slot-num">5</div>
+        <div><div class="slot-name">The Wildcard</div><div class="slot-desc">No rules — the most "you" charm you own</div></div>
+        <span class="slot-tag t5">Open</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="insight-strip">
+  <div class="insight-inner">
+    <div class="insight-quote">"The clog is <em>the merch.</em>"</div>
+    <div class="insight-body">Concert tees are $60. Jerseys are $120. A Jibbitz charm is $5 — and it tells the same story. The World Cup is a 39-day cultural moment where billions of people want to show who they're with. Crocs already has the FIFA-licensed product. This campaign gives it the platform, the creators, and the content engine to convert that cultural energy into GMV at scale — in real time, across every round of the tournament.</div>
+  </div>
+</div>
+
+<section>
+  <div class="sec-label"><span></span>The framework</div>
+  <h2>5 charms. <em>5 stories.</em></h2>
+  <p class="sec-intro">Each slot in the proposed Build Your Squad bundle gets a named role. Creators fill all five and explain their picks — a personal draft that's infinitely replayable across 48 nations and 39 days.</p>
+  <div class="charm-grid">
+    <div class="cb cb-1">
+      <div class="cb-num">Slot 01</div>
+      <h3>The Nation</h3>
+      <div class="cb-role r1">Identity anchor</div>
+      <p>Your country's flag charm. The first pick that sets the clog's whole story — and the hook that makes every video instantly shareable within national fan communities.</p>
+      <div class="cb-eg">"I've never owned a jersey but I'm Brazilian to my core. This flag goes on every pair."</div>
+    </div>
+    <div class="cb cb-2">
+      <div class="cb-num">Slot 02</div>
+      <h3>The GOAT</h3>
+      <div class="cb-role r2">Opinion magnet</div>
+      <p>Your player pick. The most engagement-driving slot in the framework because everyone disagrees — built-in comment section energy on every post.</p>
+      <div class="cb-eg">"This slot caused a 20-minute argument in my friend group."</div>
+    </div>
+    <div class="cb cb-3">
+      <div class="cb-num">Slot 03</div>
+      <h3>The Artist</h3>
+      <div class="cb-role r3">Music fan entry point</div>
+      <p>Your halftime or opening ceremony artist pick. Opens the campaign to music fans who don't follow soccer — massively expanding the creator and buyer pool beyond sports audiences.</p>
+      <div class="cb-eg">"I don't watch football but Shakira has a song for every World Cup and she's my slot 3 forever."</div>
+    </div>
+    <div class="cb cb-4">
+      <div class="cb-num">Slot 04</div>
+      <h3>The Vibe</h3>
+      <div class="cb-role r4">Personal identity layer</div>
+      <p>A charm that says something about who you are beyond the tournament — a hobby, fandom, food, aesthetic, or anything that makes your clog distinctly yours.</p>
+      <div class="cb-eg">"I'm a K-pop fan who loves boba. My clog tells you that before I say a word."</div>
+    </div>
+    <div class="cb cb-5">
+      <div class="cb-num">Slot 05</div>
+      <h3>The Wildcard</h3>
+      <div class="cb-role r5">No rules</div>
+      <p>Completely open. No prompt, no theme — just the most "you" charm in your collection. The slot that makes every single clog unique and drives the most personal storytelling content.</p>
+      <div class="cb-eg">"My wildcard is a tiny frog. I don't explain it. It just lives there."</div>
+    </div>
+  </div>
+  <div class="note-box"><strong>Product note:</strong> This campaign is built around Crocs' existing FIFA-licensed Jibbitz inventory and soccer charm catalog. The "Build Your Squad" 5-pack is proposed as a curated bundle concept — a product and marketing opportunity to bring these existing SKUs together under one campaign framework for TikTok Shop.</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+  <div class="sec-label"><span></span>The retention mechanic</div>
+  <h2>The <em>Nation Drop.</em></h2>
+  <p class="sec-intro">Most campaigns peak at launch and fade. This mechanic turns every elimination into a new content moment — keeping creators posting for all 39 days without any additional spend.</p>
+  <div class="nd-box">
+    <div class="nd-label">Live mechanic — activates every round</div>
+    <div class="nd-title">When your nation gets eliminated, you swap the charm live.</div>
+    <div class="nd-body">Creators film a "retirement tribute" — one final look at their nation charm — before swapping it out and pivoting to a new pick. Every elimination match creates a wave of organic content. 48 nations eliminated across 7 rounds means 48 natural content triggers built into the tournament calendar, with zero additional production cost.</div>
+    <div class="nd-flow">
+      <div class="nd-step">Nation eliminated</div>
+      <div class="nd-arrow">→</div>
+      <div class="nd-step">Creator films tribute</div>
+      <div class="nd-arrow">→</div>
+      <div class="nd-step">Swaps charm live</div>
+      <div class="nd-arrow">→</div>
+      <div class="nd-step">Links new charm in Shop</div>
+      <div class="nd-arrow">→</div>
+      <div class="nd-step">Drives repeat GMV</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+  <div class="sec-label"><span></span>Campaign timeline</div>
+  <h2>Built around <em>the tournament.</em></h2>
+  <p class="sec-intro">Four phases mapped to the real FIFA calendar — built-in momentum, urgency, and cultural relevance without Crocs having to manufacture it.</p>
+  <div class="tl">
+    <div class="tl-row">
+      <div class="tl-left"><div class="tl-label">Pre-launch</div><div class="tl-dates">Jun 8–10</div></div>
+      <div class="tl-spine"><div class="tl-dot d-green"></div><div class="tl-line"></div></div>
+      <div class="tl-right"><div class="tl-card">
+        <h3>Draft Day</h3>
+        <div class="tl-sub s-green">Creator seeding + squad reveals</div>
+        <p>Top creator partners drop their Build Your Squad picks before kickoff. GOAT slot debates flood the comments. TikTok Shop links go live with FIFA-licensed Jibbitz as the anchor SKUs.</p>
+        <div class="tl-mech"><strong>Content hook:</strong> "3 days until kickoff — here's my starting clog. Drop yours below." Seeds the hashtag and builds anticipation before the algorithm catches up.</div>
+      </div></div>
+    </div>
+    <div class="tl-row">
+      <div class="tl-left"><div class="tl-label">Group Stage</div><div class="tl-dates">Jun 11–Jul 2</div></div>
+      <div class="tl-spine"><div class="tl-dot d-gold"></div><div class="tl-line"></div></div>
+      <div class="tl-right"><div class="tl-card">
+        <h3>Squad Season</h3>
+        <div class="tl-sub s-gold">Mass activation + affiliate scale</div>
+        <p>Micro-creator affiliate pool activated at full volume. Nation Drop mechanic begins as group stage eliminations kick in. #BuildYourSquad reaches critical mass via duets and stitches across national fan communities.</p>
+        <div class="tl-mech"><strong>GMV driver:</strong> Micro-creators in soccer, lifestyle, and music niches post daily squad updates. Each Nation Drop generates a shoppable swap moment — direct SKU-level conversion per creator.</div>
+      </div></div>
+    </div>
+    <div class="tl-row">
+      <div class="tl-left"><div class="tl-label">Knockouts</div><div class="tl-dates">Jul 3–18</div></div>
+      <div class="tl-spine"><div class="tl-dot d-red"></div><div class="tl-line"></div></div>
+      <div class="tl-right"><div class="tl-card">
+        <h3>Survival Mode</h3>
+        <div class="tl-sub s-red">Peak engagement + elimination energy</div>
+        <p>Nation Drops intensify as beloved teams fall. Vibe and Wildcard slot content rises as creators lean into personal identity storytelling during the highest-stakes matches of the tournament.</p>
+        <div class="tl-mech"><strong>Retention play:</strong> Creators whose nations are eliminated pivot to Artist slot content, keeping them in the campaign through the Final with no drop in posting frequency.</div>
+      </div></div>
+    </div>
+    <div class="tl-row">
+      <div class="tl-left"><div class="tl-label">Final + Show</div><div class="tl-dates">Jul 19</div></div>
+      <div class="tl-spine"><div class="tl-dot d-purple"></div></div>
+      <div class="tl-right"><div class="tl-card">
+        <h3>The Halftime Drop</h3>
+        <div class="tl-sub s-purple">Artist slot moment + peak GMV</div>
+        <p>The campaign's biggest moment. Content pivots to the halftime show — Madonna, Shakira, and BTS headlines activate the Artist slot at full scale. Music creators who joined for slot 3 converge with soccer fans for the Final.</p>
+        <div class="tl-mech"><strong>The payoff:</strong> "Final clog" content — creators reveal their completed Build Your Squad after 39 days of swaps. The most personal, most shareable format of the entire campaign. TikTok Shop links drive final GMV push.</div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<div class="artist-section">
+  <div class="artist-inner">
+    <div class="a-eyebrow">Slot 03 — The Artist</div>
+    <h2>Music fans are buyers too.</h2>
+    <div class="a-insight">Soccer fans buy nation charms. <strong>Music fans buy artist charms.</strong> The Artist slot is a direct pipeline to the most purchase-driven fanbases on TikTok — <strong>with zero additional product development required.</strong></div>
+
+    <div class="ht-card">
+      <div class="ht-label">World Cup Final Halftime Show — July 19</div>
+      <div class="artist-row">
+        <div class="ap hl"><div class="ap-name">Madonna</div><div class="ap-fan">Global pop + fashion fandom</div></div>
+        <div class="ap hl"><div class="ap-name">Shakira</div><div class="ap-fan">Latin World Cup icon — Waka Waka nostalgia</div></div>
+        <div class="ap hl"><div class="ap-name">BTS</div><div class="ap-fan">ARMY — TikTok's most purchase-driven fanbase</div></div>
+      </div>
+      <div class="a-strat">
+        <div class="a-strat-title">Why The Artist slot unlocks a new creator audience</div>
+        <p>BTS ARMY drives some of the highest affiliate conversion rates on TikTok — they are conditioned to support their artists through purchasing. <strong>A BTS-coded Artist slot is a direct pipeline to that community.</strong> Shakira is synonymous with World Cup culture globally — her Waka Waka performance remains one of the most viewed World Cup videos in history. Madonna brings fashion-forward audiences who may never watch a match but will build a clog around the cultural moment. Together, these three artists span K-pop, Latin, and pop — covering virtually every TikTok demographic simultaneously.</p>
+      </div>
+    </div>
+
+    <div class="oc-card" style="margin-top:20px">
+      <div class="oc-label">Opening Ceremonies — Across the Host Nations</div>
+      <div class="oc-cities">
+        <div><div class="oc-city-name">United States</div><div class="oc-city-artists">Katy Perry, Future, Burna Boy</div></div>
+        <div><div class="oc-city-name">Mexico</div><div class="oc-city-artists">J Balvin, Anitta</div></div>
+        <div><div class="oc-city-name">Canada</div><div class="oc-city-artists">Michael Bublé, Alanis Morissette</div></div>
+      </div>
+      <div class="a-strat">
+        <div class="a-strat-title">Opening ceremony creator angle</div>
+        <p>Opening ceremonies activate city-specific creator communities across all three host nations. <strong>Local creators in LA, NYC, Dallas, Mexico City, Toronto, and Vancouver</strong> can build city-themed clogs anchored to their ceremony artist — giving the campaign geographic depth that maps to the tournament's actual North American footprint.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="sec-label"><span></span>Creator mix</div>
+  <h2>Who we <em>activate.</em></h2>
+  <p class="sec-intro">Three creator communities — soccer, music, and lifestyle — each with a natural entry point into the campaign and a clear path to affiliate conversion.</p>
+  <div class="tier-grid">
+    <div class="tier-card">
+      <span class="tier-badge b-micro">Micro Creators — 10K–100K</span>
+      <div class="tier-stat">Conversion engine</div>
+      <div class="tier-sub">40–60 active affiliates across soccer, K-pop, Latin music, and lifestyle</div>
+      <ul class="tier-list">
+        <li>Higher engagement-to-follower ratio</li>
+        <li>Niche community trust drives CTR</li>
+        <li>Lower CPM, faster onboarding via TSP</li>
+        <li>Performance-based incentive structure</li>
+        <li>Nation Drop content most credible at this tier</li>
+      </ul>
+    </div>
+    <div class="tier-card ft">
+      <span class="tier-badge b-mid">Mid-Tier Creators — 100K–500K</span>
+      <div class="tier-stat">Awareness amplifier</div>
+      <div class="tier-sub">6–10 anchor partners for campaign launches and Final Week</div>
+      <ul class="tier-list">
+        <li>Anchors Draft Day and Halftime Drop moments</li>
+        <li>Co-created "signature clog" content series</li>
+        <li>Soccer + music crossover creators prioritized</li>
+        <li>Deeper activation with contest/incentive layer</li>
+        <li>First to receive charm seeding and gifting</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+  <div class="sec-label"><span></span>Measuring success</div>
+  <h2>What <em>good looks like.</em></h2>
+  <p class="sec-intro">KPIs tracked at the creator, content, and campaign level across all 39 days — GMV and affiliate productivity as the primary business outcomes.</p>
+  <div class="kpi-row">
+    <div class="kpi-cell">
+      <div class="kpi-label">Primary</div>
+      <div class="kpi-val">GMV</div>
+      <div class="kpi-desc">Total sales via creator affiliate links — tracked per creator, charm SKU, content format, and tournament phase</div>
+    </div>
+    <div class="kpi-cell">
+      <div class="kpi-label">Conversion</div>
+      <div class="kpi-val">CTR → Checkout</div>
+      <div class="kpi-desc">In-video product tap rate and checkout completion — identifies top creator and content combinations</div>
+    </div>
+    <div class="kpi-cell">
+      <div class="kpi-label">Retention</div>
+      <div class="kpi-val">Repeat GMV</div>
+      <div class="kpi-desc">Nation Drop swap purchases — measures whether the mechanic drives repeat transactions beyond the initial buy</div>
+    </div>
+    <div class="kpi-cell">
+      <div class="kpi-label">Reach</div>
+      <div class="kpi-val">#BuildYourSquad</div>
+      <div class="kpi-desc">Hashtag views, UGC volume, and duet/stitch rate — leading indicator of organic amplification</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <p><strong>Eunice Pak</strong> — Brand Activation Concept for Crocs, Inc.</p>
+    <p>Digital Marketplace Specialist, Social Commerce — Application 2026</p>
+  </div>
+  <div class="f-right">
+    <p><strong>eunicepak.com</strong></p>
+    <p>linkedin.com/in/eunice-pak8</p>
+  </div>
+</footer>
+</body>
+</html>
